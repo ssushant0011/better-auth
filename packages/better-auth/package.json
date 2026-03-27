@@ -664,7 +664,7 @@
     "better-sqlite3": "^11.6.0",
     "concurrently": "^9.1.2",
     "drizzle-orm": "^0.38.2",
-    "happy-dom": "^15.11.7",
+    "happy-dom": "^20.8.8",
     "hono": "^4.6.13",
     "listhen": "^1.9.0",
     "mongodb": "^6.11.0",
